@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Md Nahidul Islam - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<button class="toggle-btn" onclick="toggleMode()">🌙 Dark Mode</button>
+
+<header>
+    <img src="profile.jpg" class="profile-pic" alt="Md Nahidul Islam">
+    <h1>Md Nahidul Islam</h1>
+    <p class="subtitle">2nd Year Student — Brunel University London</p>
+    <p class="subtitle">Accounting & Business Management</p>
+</header>
+
+<section class="about fade">
+    <h2>About Me</h2>
+    <p>
+        I am a second-year Accounting & Business Management student at Brunel University London
+        with a strong interest in taxation, auditing, finance, and business strategy.
+        I enjoy analysing real-world business problems using data and critical thinking.
+    </p>
+</section>
+
+<section class="skills fade">
+    <h2>Skills</h2>
+
+    <div class="skill">
+        <span>Taxation</span>
+        <div class="progress">
+            <div class="progress-bar" data-level="85%"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <span>Auditing</span>
+        <div class="progress">
+            <div class="progress-bar" data-level="80%"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <span>Financial Management</span>
+        <div class="progress">
+            <div class="progress-bar" data-level="75%"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <span>Excel Modelling</span>
+        <div class="progress">
+            <div class="progress-bar" data-level="70%"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <span>Data Analysis</span>
+        <div class="progress">
+            <div class="progress-bar" data-level="72%"></div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <span>Communication</span>
+        <div class="progress">
+            <div class="progress-bar" data-level="78%"></div>
+        </div>
+    </div>
+</section>
+
+<section class="documents fade">
+    <h2>Documents</h2>
+
+    <p><strong>Curriculum Vitae</strong></p>
+    <a href="cv.pdf" download>
+        <button><i class="fa-solid fa-file-pdf"></i> Download CV</button>
+    </a>
+
+    <p><strong>Research Paper</strong></p>
+    <a href="research-paper.pdf" download>
+        <button><i class="fa-solid fa-file-lines"></i> Download Research Paper</button>
+    </a>
+</section>
+
+<section class="contact fade">
+    <h2>Contact</h2>
+
+    <p><i class="fa-solid fa-phone"></i> <strong>Phone:</strong> 07865431063</p>
+
+    <p>
+        <i class="fa-solid fa-envelope"></i>
+        <strong>Email:</strong>
+        <a href="mailto:islammdnahidul76@gmail.com">
+            islammdnahidul76@gmail.com
+        </a>
+    </p>
+
+    <p>
+        <i class="fa-brands fa-linkedin"></i>
+        <strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/mdnahidulislam3" target="_blank">
+            linkedin.com/in/mdnahidulislam3
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2025 Md Nahidul Islam</p>
+</footer>
+
+<script>
+function toggleMode() {
+    document.body.classList.toggle("light");
+    const btn = document.querySelector(".toggle-btn");
+    btn.textContent = document.body.classList.contains("light")
+        ? "🌑 Light Mode"
+        : "🌙 Dark Mode";
+}
+
+window.addEventListener("load", () => {
+    document.querySelectorAll(".progress-bar").forEach(bar => {
+        bar.style.width = bar.getAttribute("data-level");
+    });
+});
+</script>
+
+</body>
+</html>
